@@ -1,6 +1,5 @@
 import { createContext, useState, useContext } from 'react';
-import type { ReactNode } from 'react';
-import { Outlet } from 'react-router';
+import { Outlet } from 'react-router-dom';
 
 export interface Arrangement {
   id: number;
@@ -150,7 +149,11 @@ const mockArrangements: Arrangement[] = [
 ];
 
 export function RootLayout() {
-  const [user, setUser] = useState<User | null>(null);
+  const [user, setUser] = useState<User | null>({
+      name: "Petar",
+      surname: "Petrović",
+      email: "petar.petrovic@gmail.com"
+    });
   const [wishlist, setWishlist] = useState<number[]>([]);
   const [reservations, setReservations] = useState<number[]>([]);
 
