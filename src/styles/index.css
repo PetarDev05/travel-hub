@@ -17,26 +17,31 @@
   --heading: #303030;
   --black: #000000;
 
+  --shadow: #dedede;
+
   --color-discount: #ef4444;
   --color-last-minute: #f97316;
   --color-success: #10b981;
 
   --indigo: #4f46e5;
   --hover: #4338ca;
-  --purple: #6e3adf;
+  --purple: #9d47f2;
 }
 
 * {
   font-family: "Inter";
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
+}
+
+@theme {
+  --shadow-card: 0px 0px 5px 2px var(--shadow);
+  --shadow-card-hover: 0px 0px 14px 2px var(--shadow);
 }
 
 /* Font sizes */
 
-@theme {
-  --main-heading-size: 28px;
+
+  /* --main-heading-size: 28px;
   --logo-size: 24px;
   --profile-subheading-size: 24px;
   --wishlist-subheading-size: 24px;
@@ -59,7 +64,10 @@
   --old-price-size: 11px;
   --discount-price-size: 11px;
   --email-size: 11px;
-  --card-offer-type-size: 10px;
-}
+  --card-offer-type-size: 10px; */
+
+/* p-4 = 16px */
+/* 1 = 4px */
+/* border text bg shadow -(--ime-boje) */
 
 /* Imacemo samo jedan css fajl, jer koristimo tailwindcss */

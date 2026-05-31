@@ -1,5 +1,5 @@
 const Reset = () => {
-  return <div></div>;
+  return <section></section>;
 };
 
 export default Reset;

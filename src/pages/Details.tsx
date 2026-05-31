@@ -1,5 +1,5 @@
 const Details = () => {
-  return <div></div>;
+  return <section></section>;
 };
 
 export default Details;

@@ -15,6 +15,13 @@ const App = () => {
   return (
     <main>
       <Routes>
+        {/* Form Routes */}
+
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/verify" element={<Verify />} />
+        <Route path="/reset" element={<Reset />} />
+
         {/* Main Routes */}
 
         <Route path="/" element={<Navigate to="/login" />} />
@@ -23,13 +30,6 @@ const App = () => {
         <Route path="/wishlist" element={<WishList />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/details/:id" element={<Details />} />
-
-        {/* Form Routes */}
-
-        <Route path="/login" element={<Login />} />
-        <Route path="/register" element={<Register />} />
-        <Route path="/verify" element={<Verify />} />
-        <Route path="/reset" element={<Reset />} />
       </Routes>
       <Toaster />
     </main>

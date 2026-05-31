@@ -1,5 +1,5 @@
 const Verify = () => {
-  return <div></div>;
+  return <section></section>;
 };
 
 export default Verify;

@@ -1,5 +1,5 @@
 const WishList = () => {
-  return <div></div>;
+  return <section></section>;
 };
 
 export default WishList;
